@@ -1,0 +1,5 @@
+BasedOnStyle: Microsoft
+Language: CSharp
+ColumnLimit: 108
+IndentWidth: 4
+AllowShortIfStatementsOnASingleLine: Never
